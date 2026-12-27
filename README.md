@@ -12,7 +12,7 @@ An anime boy made with Python ASCII art and animation.
 
 ✨ Features
 
-- Animated purple eye
+- Animated Anime Boy
 - Detailed ASCII visuals
 - Python-powered animation
 
