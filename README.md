@@ -7,7 +7,7 @@ An anime boy made with Python ASCII art and animation.
 🎬 Preview
 
 <p align="center">
-  <img src="purple-eye.gif" width="400">
+  <img src="anime-boy.gif" width="400">
 </p>
 
 ✨ Features
